@@ -2,11 +2,21 @@ Data Engineer based in Seoul, Korea 🇰🇷
 
 <!-- committers.top's own badges are 377px wide each, so shields.io reads the
      rank out of each badge's <title> and redraws it in the flat-square style
-     the tech badges below use. -->
+     the tech badges below use.
+
+     The GitRanks badges rank by contributions because the stars ranking
+     needs 5+ stars on owned repositories and reads "not yet" here.
+     scheme=classic pins the blue the badges beside them use. They sit in
+     their own paragraph so the row breaks between the two sources instead
+     of wrapping in the middle of the GitRanks set. -->
 
 [![South Korean public-commit ranking on committers.top](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fsouth_korea%2Fdevseunggwan.svg&query=substring-before%28substring-after%28%2F%2F%2A%5Blocal-name%28%29%3D%27title%27%5D%2C%27%23%27%29%2C%27+%27%29&label=KR+commits&prefix=%23&style=flat-square&color=007ec6)](https://committers.top/south_korea#devseunggwan)
 [![South Korean public-contribution ranking on committers.top](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fsouth_korea_public%2Fdevseunggwan.svg&query=substring-before%28substring-after%28%2F%2F%2A%5Blocal-name%28%29%3D%27title%27%5D%2C%27%23%27%29%2C%27+%27%29&label=KR+contributions&prefix=%23&style=flat-square&color=007ec6)](https://committers.top/south_korea_public#devseunggwan)
 [![South Korean all-contribution ranking on committers.top](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fsouth_korea_private%2Fdevseunggwan.svg&query=substring-before%28substring-after%28%2F%2F%2A%5Blocal-name%28%29%3D%27title%27%5D%2C%27%23%27%29%2C%27+%27%29&label=KR+all&prefix=%23&style=flat-square&color=007ec6)](https://committers.top/south_korea_private#devseunggwan)
+
+[![South Korean contribution ranking on GitRanks](https://gitranks.com/badge/user/devseunggwan/rank.svg?by=contributions&scope=country&scheme=classic)](https://gitranks.com/profile/devseunggwan)
+[![Worldwide contribution ranking on GitRanks](https://gitranks.com/badge/user/devseunggwan/rank.svg?by=contributions&scheme=classic)](https://gitranks.com/profile/devseunggwan)
+[![Contribution tier on GitRanks](https://gitranks.com/badge/user/devseunggwan/tier.svg?by=contributions&scheme=classic)](https://gitranks.com/profile/devseunggwan)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
